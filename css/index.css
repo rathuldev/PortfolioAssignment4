@@ -1,0 +1,491 @@
+html {
+    font-size: 15px;
+    font-family: Roboto;
+    background-color: #fff;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.headerCont {
+    border-bottom: 1px solid #eee;
+}
+
+.containerDiv {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.headerFlex {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo a,
+.logo a:hover {
+    color: #2a66f0;
+}
+
+.menu a {
+    color: #2a66f0;
+    font-size: 18px;
+    font-weight: 500;
+    text-decoration: none;
+}
+
+.menu a:hover {
+    color: #102c65;
+}
+
+.topBannerHead {
+    font-size: 24px;
+    margin-bottom: 0px;
+    margin-left: 5px;
+    color: #102c65;
+}
+
+.topBannerContnet {
+    margin: 5px 0 10px 0;
+    font-size: 4rem;
+    font-weight: 500;
+}
+
+
+.pf-sml-descflx {
+    display: flex;
+    align-items: flex-start;
+    padding-left: 10%;
+    height: 100%;
+}
+
+.btnContact {
+    margin: 5px 0 10px 5px;
+    background-color: #1d4cbb;
+    padding: 10px 40px;
+    color: #fff;
+    border-radius: 6px;
+    border: 1px solid #1d4cbb;
+    font-size: 18px;
+    text-decoration: none;
+}
+
+.btnContact:hover {
+    background-color: #102c65;
+}
+
+.topBg {
+    background-image: url('../images/developerbgMob.png');
+    background-size: 100% 100%;
+    height: 1000px;
+}
+
+.footer {
+    margin-top: 5%;
+    padding: 2.5% 0;
+    text-align: center;
+    background-color: #102c65;
+    color: #fff;
+    float: left;
+    width: 100%;
+}
+
+.animation-container {
+    overflow: hidden;
+}
+
+.slide-textInRight {
+    animation: slideInRight 1.5s ease-out forwards;
+    opacity: 0;
+}
+
+.slide-up-element {
+    animation: slideFromBottom 0.8s ease-out forwards;
+    opacity: 0;
+}
+
+
+@keyframes slideInRight {
+    from {
+        transform: translateX(-100%);
+        opacity: 0;
+    }
+
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+
+@keyframes slideFromBottom {
+    from {
+        transform: translateY(100%);
+        opacity: 0;
+    }
+
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+.innerSection {
+    float: left;
+    width: 100%;
+}
+
+.pf-Grid {
+    display: grid;
+    grid-template-columns: 330px 1fr;
+    grid-template-rows: 200px 450px 1fr;
+    align-items: center;
+}
+
+.pf-innerGridHeader {
+    grid-column: span 2;
+}
+
+.pf-aboutImg {
+    width: 100%;
+}
+
+.plr-15 {
+    padding-left: 15px;
+    padding-right: 15px;
+}
+
+.pf-subHead {
+    font-size: 2.5rem;
+    font-weight: 500;
+    text-align: center;
+    color: #102b63;
+    width: 100%;
+    max-width: 305px;
+    margin: 0 auto;
+    border-bottom: 2px solid #102b63;
+    padding-bottom: 10px;
+}
+
+.propic {
+    text-align: center;
+}
+
+.subHead2 {
+    font-size: 1.4rem;
+    line-height: 30px;
+}
+
+.skillGridUl {
+    display: grid;
+    grid-template-columns: 32.7% 32.7% 32.7%;
+    list-style: none;
+    padding: 0;
+    align-items: center;
+    text-align: center;
+    gap: 5px;
+}
+
+.skillGridUl li {
+    border: 1px solid #b5cff8;
+    padding: 10px 15px;
+    border-radius: 5px;
+}
+
+.cardflex {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.projectCard {
+    width: 455px;
+    background-color: #fff;
+    border: 1px solid #eee;
+    border-radius: 8px;
+    padding: 20px;
+    box-shadow: 0px 0px 10px 0px #7493d2;
+}
+
+.txtContent {
+    font-size: 1rem;
+    ;
+}
+
+.projectCard img {
+    width: 100%
+}
+
+.pf-project {
+    margin: 5% auto;
+}
+
+.pf-mb-5 {
+    margin-bottom: 5%;
+}
+
+.formContainer {
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+fieldset {
+    padding: 5%;
+    border-radius: 5px;
+    border-color: #7493d2;
+    box-shadow: 0px 0px 10px 0px #7493d2;
+    border-width: 2px;
+}
+
+fieldset>div {
+    display: flex;
+    align-items: center;
+    margin-bottom: 5px;
+}
+
+fieldset>div>label {
+    width: 30%;
+}
+
+fieldset>div>input,
+fieldset>div>textarea {
+    width: 70%;
+    padding: 8px;
+    border-radius: 4px;
+    border-width: 0.1px;
+    border-color: #a7a3a3;
+
+}
+
+legend {
+    padding: 0 1%;
+    color: #102b63;
+    font-size: 1.25rem;
+}
+
+.btnSubmit {
+    margin: 5px 0 10px 5px;
+    background-color: #1d4cbb;
+    padding: 10px 40px;
+    color: #fff;
+    border-radius: 6px;
+    border: 1px solid #1d4cbb;
+    font-size: 18px;
+}
+
+.btnSubmit:hover {
+    background-color: #102c65;
+}
+
+#menu-btn {
+    position: absolute;
+    top: -100%;
+    left: -100%;
+}
+
+/* Hide hamburger for bigger screens */
+.menu-icon {
+    visibility: hidden;
+}
+
+.menu {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-right: 2rem;
+}
+
+header a {
+    text-decoration: none;
+}
+
+@media screen and (max-width:768px) {
+    .pf-Grid {
+        grid-template-rows: 150px 380px 1fr;
+    }
+
+    .pt-30 {
+        padding-top: 30%;
+    }
+
+    .pf-sml-descflx-direction {
+        flex-direction: column;
+        justify-content: flex-start;
+    }
+
+    .topBannerContnet {
+        font-size: 2.5rem;
+    }
+
+    .btnContact {
+        padding: 10px 25px;
+    }
+
+    .pf-aboutImg {
+        max-width: 400px;
+    }
+
+    .pf-innerGridHeader,
+    .propic,
+    .pf-aboutContent {
+        grid-column: span 2;
+    }
+
+    .skillGridUl {
+        grid-template-columns: 49% 49%;
+
+    }
+
+    /* mobile menu */
+    .logo a {
+        margin-left: 20px;
+    }
+
+    .headerFlex {
+        align-items: flex-start;
+    }
+
+    .menu-btn {
+        display: none;
+    }
+
+    .menu-icon {
+        grid-area: hamburger;
+        cursor: pointer;
+        display: flex;
+        justify-content: flex-end;
+        align-items: baseline;
+        padding: 30px 20px 30px 0;
+        position: relative;
+        user-select: none;
+        visibility: visible;
+    }
+
+    .navicon {
+        background: #333;
+        display: block;
+        height: 2px;
+        width: 18px;
+        position: relative;
+    }
+
+    .navicon:before {
+        top: 5px;
+    }
+
+    .navicon:after {
+        top: -5px;
+    }
+
+    .navicon:before,
+    .navicon:after {
+        background: #333;
+        display: block;
+        width: 100%;
+        height: 100%;
+        content: "";
+        position: absolute;
+        transition: all 0.2s ease-out;
+    }
+
+    .menu {
+        grid-area: nav;
+        max-width: unset;
+        max-height: 0;
+        transition: max-height 0.2s ease-out;
+        overflow: hidden;
+        margin: 0;
+        padding: 0;
+        background-color: #fff;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .menu a {
+        padding: 20px 20px;
+        border-right: 1px solid #f4f4f4;
+        background-color: #eee;
+        width: 100%;
+        text-align: center;
+    }
+
+    .menu-btn:checked~.menu {
+        max-height: 240px;
+    }
+
+    .menu-btn:checked~.menu-icon .navicon {
+        background: transparent;
+    }
+
+    .menu-btn:checked~.menu-icon .navicon:before {
+        transform: rotate(-45deg);
+    }
+
+    .menu-btn:checked~.menu-icon .navicon:after {
+        transform: rotate(45deg);
+    }
+
+    .menu-btn:checked~.menu-icon .navicon:before,
+    .menu-btn:checked~.menu-icon .navicon:after {
+        top: 0;
+    }
+}
+
+@media screen and (min-width:769px) and (max-width: 1024px) {
+    .menu {
+        gap: 25px;
+    }
+
+    .topBg {
+        background-image: url('../images/developerbg.png');
+        height: 480px;
+    }
+
+    .topBannerContnet {
+        font-size: 2.5rem;
+    }
+
+    .pf-sml-descflx-direction {
+        flex-direction: column;
+        justify-content: center;
+    }
+
+    .pf-innerGridHeader {
+        grid-column: span 2;
+    }
+
+    .skillGridUl {
+        grid-template-columns: 49% 49%;
+
+    }
+
+    .pf-subHead {
+    font-size: 3rem;}
+}
+
+@media screen and (min-width:1025px) {
+    .menu {
+        gap: 25px;
+    }
+
+    .topBg {
+        background-image: url('../images/developerbg.png');
+        height: 793px;
+    }
+
+    .pf-sml-descflx-direction {
+        flex-direction: column;
+        justify-content: center;
+    }
+
+    .pf-subHead {
+        font-size: 3.5rem;
+    }
+}

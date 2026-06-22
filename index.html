@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="./css/index.css" />
+</head>
+
+<body>
+    <header class="headerCont">
+        <div class="containerDiv headerFlex">
+            <h1 class="logo"><a href="#">Rathul</a></h1>
+            <div>
+            <input class="menu-btn" type="checkbox" id="menu-btn" name="menu-btn" />
+            <label class="menu-icon" for="menu-btn">
+                <span class="navicon" aria-label="Hamburger menu 'icon'" />
+            </label>
+
+            <nav class="menu">
+                <a class="nav-item" href="#about">About Me</a>
+                <a class="nav-item" href="#project">Projects</a>
+                <a class="nav-item" href="#contact">Contact Me</a>
+            </nav>
+            
+        </div>
+    </header>
+    <main>
+        <div class="container">
+            <section class="topBg">
+                <div class="pf-sml-descflx pf-sml-descflx-direction animation-container pt-30">
+                    <h2 class="topBannerHead slide-textInRight">Hello, I&rsquo;m</h2>
+                    <p class="topBannerContnet slide-textInRight">Rathul Prakash</p>
+                    <a class="btnContact slide-up-element" href="#contact">Contact</a>
+                </div>
+            </section>
+
+            <section class="innerSection pf-about" id="about">
+                <article>
+                    <div class="containerDiv pf-Grid">
+                        <div class="pf-innerGridHeader plr-15">
+                            <header>
+                                <h2 class="pf-subHead">About Me</h2>
+                            </header>
+                        </div>
+                        <div class="propic plr-15"><img class="pf-aboutImg" src="./images/aboutepic.png"
+                                alt="profile pic" title="profile" /></div>
+                        <div class="pf-aboutContent plr-15">
+                            <h3 class="subHead2">Rathul | Full Stack develeper</h3>
+                            <h3 class="subHead2">I'm a passionate developer <br /> who loves to create.</h3>
+                            <p class="txtContent">Front End develeper with 5 years of experience working with
+                                Javascript, CSS, HTML to
+                                deliver
+                                exceptional
+                                customer experiences.</p>
+                            <h3 class="subHead2">Skills</h3>
+                            <ul class="skillGridUl">
+                                <li>HTML</li>
+                                <li>CSS</li>
+                                <li>JavaScript</li>
+                                <li>MongoDB</li>
+                                <li>ReactJS</li>
+                                <li>NodeJS</li>
+                                <li>ExpressJS</li>
+                                <li>Bootstrap</li>
+                            </ul>
+                        </div>
+                    </div>
+                </article>
+            </section>
+
+            <section class="innerSection pf-project" id="project">
+                <article>
+                    <header>
+                        <h2 class="pf-subHead pf-mb-5">Projects</h2>
+                    </header>
+                    <div class="cardContainer cardflex plr-15">
+                        <div class="projectCard">
+                            <img src="./images/eventmangement.png" alt="Event management" title="Event management" />
+                            <h3>Event Management</h3>
+                            <p class="txtContent">Eventstoday is an online event management project, used to manage all
+                                activities related
+                                to
+                                an
+                                event.
+                            </p>
+                            <p>Front End: PHP</p>
+                            <p>Back End: MYSQL</p>
+                        </div>
+                        <div class="projectCard">
+                            <img src="./images/bulkybook.png" alt="BulkyBook management" title="BulkyBook management" />
+                            <h3>BulkyBook Management</h3>
+                            <p class="txtContent">BulkyBook is an e-commercial website used to buy books online. You can
+                                order bulk amount
+                                book
+                                using
+                                this application and also currently working on this project to improve my skills.</p>
+                            <p>Front End: PHP</p>
+                            <p>Back End: MYSQL</p>
+                        </div>
+                    </div>
+                </article>
+            </section>
+
+            <section class="innerSection pf-contact" id="contact">
+                <article>
+                    <header>
+                        <h2 class="pf-subHead pf-mb-5">Contact Us</h2>
+                    </header>
+                    <div class="formContainer plr-15">
+                        <form>
+                            <fieldset>
+                                <legend>Contact Form</legend>
+                                <div>
+                                    <label for="txtName">Name : </label>
+                                    <input type="text" name="txtName" id="txtName" placeholder="Enter Your Name"
+                                        required />
+                                </div>
+                                <br />
+                                <div>
+                                    <label for="txtEmail">Email : </label>
+                                    <input type="email" name="txtEmail" id="txtEmail" placeholder="Enter Your Email"
+                                        required />
+                                </div>
+                                <br />
+                                <div>
+                                    <label for="txtMessage">Message : </label>
+                                    <textarea id="txtMessage" name="txtMessage" rows="4"></textarea>
+                                </div>
+                                <br />
+                                <div class="w-100 txtcenter"><button class="btnSubmit" type="submit">Submit</button>
+                                </div>
+                            </fieldset>
+                        </form>
+                    </div>
+                </article>
+            </section>
+        </div>
+    </main>
+    <div class="footer">
+        <footer>
+            <p>&copy; 2026 Rathul. All Rights Reserved.</p>
+        </footer>
+    </div>
+</body>
+
+</html>
